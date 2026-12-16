@@ -1,0 +1,5 @@
+# 대화 기록·접속 코드·개인 설정은 저장소에 올리지 않는다
+data/
+ai-team.config.json
+test-output/
+node_modules/

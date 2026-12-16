@@ -1,0 +1,8 @@
+{
+  "_설명": "필요할 때만 이 파일을 ai-team.config.json 으로 복사해 고치세요. 없으면 아래 기본값으로 돕니다. API 키는 여기에 넣지 않습니다.",
+  "timeoutMs": 180000,
+  "allowedHosts": [],
+  "claude": { "command": "claude", "model": "", "allowApiKeyEnv": false },
+  "gpt": { "command": "codex", "model": "", "allowApiKeyEnv": false },
+  "gemini": { "command": "auto", "model": "", "allowApiKeyEnv": false }
+}

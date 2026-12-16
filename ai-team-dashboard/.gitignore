@@ -3,3 +3,4 @@ data/
 ai-team.config.json
 test-output/
 node_modules/
+*.zip

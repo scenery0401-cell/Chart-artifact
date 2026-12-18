@@ -1,0 +1,16 @@
+{
+  "name": "ai-team-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GPT·Gemini·Claude·Muse 를 한 화면에서 부르는 개인용 로컬 대시보드 (공개 배포 안 함)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "lan": "node server.js --lan",
+    "test": "node --test test/unit.test.js",
+    "e2e": "node test/e2e.mjs"
+  }
+}

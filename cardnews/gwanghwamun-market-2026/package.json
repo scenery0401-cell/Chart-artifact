@@ -1,0 +1,18 @@
+{
+  "name": "gwanghwamun-market-2026-cardnews",
+  "private": true,
+  "type": "module",
+  "description": "광화문 마켓 2026 총정리 카드뉴스 6장(1080×1350 PNG)을 굽는 도구",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "pretendard": "1.3.9"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
